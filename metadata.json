@@ -1,0 +1,6 @@
+{
+  "name": "BasinCast",
+  "description": "Aplicación científica para el pronóstico mensual de series temporales hidrológicas y de demanda hídrica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
